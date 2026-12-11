@@ -62,7 +62,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const d = new FormData(form);
         const body = encodeURIComponent(d.get('message') + '\n\nFrom: ' + d.get('name') + ' (' + d.get('email') + ')');
         document.getElementById('form-note').textContent = 'Opening your email app...';
-        window.location.href = 'mailto:bensonngugi@proton.me?subject=' + encodeURIComponent('Portfolio enquiry from ' + d.get('name')) + '&body=' + body;
+        window.location.href = 'mailto:Bensonngugi@proton.me?subject=' + encodeURIComponent('Portfolio enquiry from ' + d.get('name')) + '&body=' + body;
     });
 
     // Theme toggle (dark default, remembered)
@@ -79,18 +79,5 @@ document.addEventListener('DOMContentLoaded', () => {
         try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
         paintTheme();
     });
-
-    // Project filter
-    const filterBtns = document.querySelectorAll('.filter-btn');
-    const groups = document.querySelectorAll('.category-section');
-    filterBtns.forEach(btn => btn.addEventListener('click', () => {
-        const f = btn.dataset.filter;
-        filterBtns.forEach(b => {
-            const on = b === btn;
-            b.classList.toggle('is-active', on);
-            b.setAttribute('aria-pressed', String(on));
-        });
-        groups.forEach(g => { g.hidden = !(f === 'all' || g.id === f); });
-    }));
 
 });
