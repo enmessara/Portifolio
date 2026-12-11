@@ -735,3 +735,26 @@ body { background: #0b0f19; color: #e6e9ef; }
 :root[data-theme="light"] .chip { background: #fff; border-color: rgba(0,0,0,0.12); color: #374056; }
 :root[data-theme="light"] .avatar { background: #e8ecf5; border-color: #d5dbe8; }
 :root[data-theme="light"] .navbar.scrolled { border-bottom-color: rgba(0,0,0,0.08); }
+
+/* IT portfolio additions */
+section{scroll-margin-top:70px}
+.auto-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px}
+.auto-grid .chips{margin-top:16px}
+.prose{max-width:70ch;margin-inline:auto}
+.availability{border-left:3px solid #2f6df6;padding-left:12px;font-weight:600;margin-bottom:16px}
+.hero-image{position:relative;isolation:isolate}
+.topology{position:absolute;inset:0;width:100%;height:100%;z-index:-1;fill:#2f6df6;stroke:#2f6df6;stroke-opacity:.35}
+.topology path{fill:none}
+.shot{display:grid;place-items:center;aspect-ratio:3/2;height:auto;border-bottom:1px dashed #8886;opacity:.7}
+.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;margin-bottom:12px}
+.status{border:1px solid #d99a00;border-radius:6px;padding:2px 8px;font-weight:700}
+.repo{margin-top:16px;font-size:13px;opacity:.75}
+.after{margin:32px auto 0}
+@media(max-width:1024px){
+.nav-toggle{display:block}.theme-toggle{margin-left:auto}
+.nav-menu{display:none}
+.nav-menu.active{display:flex;align-items:center;background:#0a0a1a}
+:root[data-theme="light"] .nav-menu.active{background:#f6f7fb}}
+.hero-buttons{flex-wrap:wrap}
+.hero-buttons .btn{white-space:nowrap}
+.hero-image{min-height:380px;display:flex;align-items:center;justify-content:center}
